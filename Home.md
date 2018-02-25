@@ -1,13 +1,13 @@
-Welcome to the at wiki!
+# Welcome to the at wiki!
 
-Installation procedure.
+## Installation procedure.
 The AT code in this repository evolved from version 1.3 of the original code and is now maintained by the 'atcollab' collaboration, 
 involving people from different research institutes. 
 The latest release can be found `here <https://github.com/atcollab/at/releases>`.
 
-Prerequisites:
+## Prerequisites:
 1. install git on your computer
-2. download the latest version
+2. download the latest version of AT 
 
 >> git clone https://github.com/atcollab/at.git
 
