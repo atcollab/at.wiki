@@ -1,4 +1,4 @@
-# Welcome to the at wiki!
+# Welcome to the Accelerator Toolbox Collaborative WIKI!
 
 ## Installation procedure.
 The AT code in this repository evolved from version 1.3 of the original code and is now maintained by the 'atcollab' collaboration, 
@@ -17,8 +17,9 @@ The latest release can be found `here <https://github.com/atcollab/at/releases>`
 >> atmexall
 
 5. Update helpfiles
->> at atupdateContents
+>> atupdateContents
 
 athelp list all main functions
 
-6. Update html doc
+6. Update html documentation
+>> atm2html
